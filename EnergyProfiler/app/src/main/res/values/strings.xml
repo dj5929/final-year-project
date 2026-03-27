@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Energy Profiler</string>
+    <string name="run_inference">Run Inference</string>
+    <string name="check_idle_power">Idle Power</string>
+    <string name="tflitemodel">TfLiteModel</string>
+    <string name="select_model">Select Model</string>
+</resources>
